@@ -11,7 +11,7 @@
           "name": "CharmReplacer-v1.8.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/SkinChanger_FlippingIsHard/releases/download/v1.8.0/CharmReplacer-v1.8.0.zip",
           "size": 70668,
-          "download_count": 36
+          "download_count": 37
         }
       ]
     },
@@ -26,7 +26,7 @@
           "name": "StickerSwap-v1.1.1.zip",
           "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.1.1/StickerSwap-v1.1.1.zip",
           "size": 393522,
-          "download_count": 28
+          "download_count": 29
         }
       ]
     },
@@ -86,7 +86,7 @@
           "name": "FIHUltra-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.3.0/FIHUltra-v0.3.0.zip",
           "size": 163328,
-          "download_count": 29
+          "download_count": 30
         }
       ]
     },
@@ -161,7 +161,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
           "size": 119296,
-          "download_count": 21
+          "download_count": 22
         }
       ]
     },
@@ -197,7 +197,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.0.0/SumOfBestMod.dll",
           "size": 13312,
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -212,7 +212,7 @@
           "name": "OfficialSpeedrunMod.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_OfficialSpeedrunMod/releases/download/v1.2.0/OfficialSpeedrunMod.dll",
           "size": 81408,
-          "download_count": 29
+          "download_count": 30
         }
       ]
     },
@@ -272,7 +272,7 @@
           "name": "GrapplingHook-v0.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_GrapplingHook/releases/download/v0.1.0/GrapplingHook-v0.1.0.zip",
           "size": 19255,
-          "download_count": 23
+          "download_count": 24
         }
       ]
     },
@@ -395,7 +395,7 @@
           "name": "FIHModManager.exe",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_ModManager/releases/download/v1.0.8/FIHModManager.exe",
           "size": 96848328,
-          "download_count": 53
+          "download_count": 54
         }
       ]
     }
