@@ -467,6 +467,23 @@
         "zh": "用于练习速通的存档点和飞行模式（按住 L 开启）。",
         "ko": "런 연습용 세이브스테이트와 비행 모드 (L을 길게 눌러 켜기)."
       }
+    },
+    {
+      "repo": "fabuleo8796/FlippyOS",
+      "title": "FlippyOS",
+      "author": "Fabuleo",
+      "category": "creation",
+      "icon": "sparkle",
+      "description": {
+        "en": "A real phone OS on Flippy's face: Chrome, YouTube, TikTok, Gemini, Photos, Camera, Settings and an App Store with apps from other modders (Tab opens it; needs Chrome or Edge on your PC).",
+        "es": "Un sistema operativo de teléfono real en la cara de Flippy: Chrome, YouTube, TikTok, Gemini, Fotos, Cámara, Ajustes y una App Store con apps de otros modders (Tab lo abre; necesita Chrome o Edge en tu PC).",
+        "fr": "Un vrai système de téléphone sur le visage de Flippy : Chrome, YouTube, TikTok, Gemini, Photos, Appareil photo, Réglages et un App Store avec des apps d'autres moddeurs (Tab l'ouvre ; Chrome ou Edge requis sur ton PC).",
+        "ru": "Настоящая ОС телефона на лице Флиппи: Chrome, YouTube, TikTok, Gemini, Фото, Камера, Настройки и App Store с приложениями других моддеров (Tab открывает; нужен Chrome или Edge на ПК).",
+        "pl": "Prawdziwy system telefonu na twarzy Flippy'ego: Chrome, YouTube, TikTok, Gemini, Zdjęcia, Aparat, Ustawienia i App Store z aplikacjami innych modderów (Tab otwiera; wymaga Chrome lub Edge na PC).",
+        "ar": "نظام هاتف حقيقي على وجه فليبي: Chrome وYouTube وTikTok وGemini والصور والكاميرا والإعدادات ومتجر تطبيقات فيه تطبيقات من مطورين آخرين (Tab يفتحه؛ يحتاج Chrome أو Edge على جهازك).",
+        "zh": "Flippy 脸上的真正手机系统：Chrome、YouTube、TikTok、Gemini、照片、相机、设置，以及收录其他模组作者应用的 App Store（按 Tab 打开；电脑需安装 Chrome 或 Edge）。",
+        "ko": "Flippy 얼굴 위의 진짜 휴대폰 OS: Chrome, YouTube, TikTok, Gemini, 사진, 카메라, 설정, 다른 모더들의 앱이 있는 App Store (Tab으로 열기; PC에 Chrome 또는 Edge 필요)."
+      }
     }
   ]
 }
