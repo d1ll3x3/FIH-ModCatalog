@@ -467,6 +467,23 @@
         "zh": "用于练习速通的存档点和飞行模式（按住 L 开启）。",
         "ko": "런 연습용 세이브스테이트와 비행 모드 (L을 길게 눌러 켜기)."
       }
+    },
+    {
+      "repo": "GamingGamer115/FIH-Demo-Map-Switcher",
+      "title": "Demo Map Switcher",
+      "author": "Gaming_Gamer",
+      "category": "creation",
+      "icon": "edit",
+      "description": {
+        "en": "Switch between the Full and Demo game maps.",
+        "es": "Cambia entre los mapas de la versión completa y de la demo.",
+        "fr": "Basculez entre les cartes du jeu complet et de la démo.",
+        "ru": "Переключайтесь между картами полной и демо-версии игры.",
+        "pl": "Przełączaj między mapami pełnej i demonstracyjnej wersji gry.",
+        "ar": "بدّل بين خرائط اللعبة الكاملة والتجريبية.",
+        "zh": "在完整版和试玩版游戏地图之间切换。",
+        "ko": "정식 버전과 데모 버전 게임 맵 간 전환."
+      }
     }
   ]
 }
