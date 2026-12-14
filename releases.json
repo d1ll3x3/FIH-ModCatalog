@@ -11,7 +11,7 @@
           "name": "CharmReplacer-v1.8.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/SkinChanger_FlippingIsHard/releases/download/v1.8.0/CharmReplacer-v1.8.0.zip",
           "size": 70668,
-          "download_count": 41
+          "download_count": 47
         }
       ]
     },
@@ -26,7 +26,7 @@
           "name": "StickerSwap-v1.1.1.zip",
           "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.1.1/StickerSwap-v1.1.1.zip",
           "size": 393522,
-          "download_count": 35
+          "download_count": 36
         }
       ]
     },
@@ -56,22 +56,22 @@
           "name": "FlippyAuras-v0.2.2.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.2.2/FlippyAuras-v0.2.2.zip",
           "size": 326221,
-          "download_count": 25
+          "download_count": 27
         }
       ]
     },
     "fabuleo8796/BodyAccessories": {
-      "tag_name": "v0.2.5",
-      "name": "Body Accessories 0.2.5",
-      "body": "## Body Accessories 0.2.5\n\n- **FIH Sync comes included:** sharing with other modded players works out of the box, nothing else to install. With several of my mods installed, the game runs only one copy of it.\n- Nothing else changed.\n\n**Install:** update from FIH Mod Manager, or extract `BodyAccessories-v0.2.5.zip` into the game folder.\n",
-      "published_at": "2026-11-13T20:18:27Z",
-      "html_url": "https://github.com/fabuleo8796/BodyAccessories/releases/tag/v0.2.5",
+      "tag_name": "v0.3.0",
+      "name": "Body Accessories(+) 0.3.0",
+      "body": "## Body Accessories(+) 0.3.0\n\n- **The rigged Flippy is included** (this was the separate FIH Blender Pack). At the main menu the mod copies every body skin, face, hat and back item out of your own game, once. Then press **X** in a level and **Open in Blender** under **Rigged Flippy**: Blender opens with a fully rigged Flippy (bendy spine, squash & stretch, skin/face/expression/hat/back pickers, cloth physics for capes, toon outline). He's saved, so he's there as you left him next time.\n- Want him in any Blender file? Install `fih_flippy_pack.py` (in the mod's folder) as a Blender add-on.\n- **Had FIH Blender Pack?** Delete `BepInEx\\plugins\\FIHBlenderPack`. Your copied skins and the add-on keep working (same folder).\n- The panel shows 5 accessories at once now (more are still worn), to make room.\n\n**Install:** update from FIH Mod Manager, or extract `BodyAccessories-v0.3.0.zip` into the game folder.\n",
+      "published_at": "2026-12-14T00:13:51Z",
+      "html_url": "https://github.com/fabuleo8796/BodyAccessories/releases/tag/v0.3.0",
       "assets": [
         {
-          "name": "BodyAccessories-v0.2.5.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.2.5/BodyAccessories-v0.2.5.zip",
-          "size": 500309,
-          "download_count": 17
+          "name": "BodyAccessories-v0.3.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.0/BodyAccessories-v0.3.0.zip",
+          "size": 528032,
+          "download_count": 1
         }
       ]
     },
@@ -86,7 +86,7 @@
           "name": "FIHUltra-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.3.0/FIHUltra-v0.3.0.zip",
           "size": 163328,
-          "download_count": 37
+          "download_count": 38
         }
       ]
     },
@@ -161,7 +161,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
           "size": 119296,
-          "download_count": 38
+          "download_count": 40
         }
       ]
     },
@@ -287,7 +287,7 @@
           "name": "TextChat.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.4.0/TextChat.dll",
           "size": 353280,
-          "download_count": 27
+          "download_count": 28
         }
       ]
     },
@@ -353,7 +353,7 @@
           "name": "FabuleosWorldNamer-v1.0.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.0.0/FabuleosWorldNamer-v1.0.0.zip",
           "size": 17249,
-          "download_count": 7
+          "download_count": 9
         },
         {
           "name": "FabuleosWorldNamer.dll",
