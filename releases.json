@@ -16,77 +16,107 @@
       ]
     },
     "fabuleo8796/StickerSwap": {
-      "tag_name": "v1.1.1",
-      "name": "StickerSwap 1.1.1",
-      "body": "## StickerSwap 1.1.1\n\n- **FIH Sync comes included:** sharing with other modded players works out of the box, nothing else to install. With several of my mods installed, the game runs only one copy of it.\n- Nothing else changed.\n\n**Install:** update from FIH Mod Manager, or extract `StickerSwap-v1.1.1.zip` into the game folder.\n",
-      "published_at": "2026-11-13T20:18:55Z",
-      "html_url": "https://github.com/fabuleo8796/StickerSwap/releases/tag/v1.1.1",
+      "tag_name": "v1.2.0",
+      "name": "StickerSwap 1.2.0",
+      "body": "## StickerSwap 1.2.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `StickerSwap-v1.2.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n\r\n**Install:** update from FIH Mod Manager (pick `StickerSwap-v1.2.0-hotreload.zip` to switch it on and off without restarting), or extract `StickerSwap-v1.2.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:04Z",
+      "html_url": "https://github.com/fabuleo8796/StickerSwap/releases/tag/v1.2.0",
       "assets": [
         {
-          "name": "StickerSwap-v1.1.1.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.1.1/StickerSwap-v1.1.1.zip",
-          "size": 393522,
-          "download_count": 36
+          "name": "StickerSwap-v1.2.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.2.0/StickerSwap-v1.2.0-hotreload.zip",
+          "size": 391965,
+          "download_count": 2
+        },
+        {
+          "name": "StickerSwap-v1.2.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.2.0/StickerSwap-v1.2.0.zip",
+          "size": 391965,
+          "download_count": 1
         }
       ]
     },
     "fabuleo8796/CapeEditor": {
-      "tag_name": "v1.1.1",
-      "name": "Cape Editor 1.1.1",
-      "body": "## Cape Editor 1.1.1\n\n- **FIH Sync comes included:** sharing with other modded players works out of the box, nothing else to install. With several of my mods installed, the game runs only one copy of it.\n- Nothing else changed.\n\n**Install:** update from FIH Mod Manager, or extract `CapeEditor-v1.1.1.zip` into the game folder.\n",
-      "published_at": "2026-11-13T20:18:45Z",
-      "html_url": "https://github.com/fabuleo8796/CapeEditor/releases/tag/v1.1.1",
+      "tag_name": "v1.2.0",
+      "name": "Cape Editor 1.2.0",
+      "body": "## Cape Editor 1.2.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `CapeEditor-v1.2.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n\r\n**Install:** update from FIH Mod Manager (pick `CapeEditor-v1.2.0-hotreload.zip` to switch it on and off without restarting), or extract `CapeEditor-v1.2.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:08Z",
+      "html_url": "https://github.com/fabuleo8796/CapeEditor/releases/tag/v1.2.0",
       "assets": [
         {
-          "name": "CapeEditor-v1.1.1.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.1.1/CapeEditor-v1.1.1.zip",
-          "size": 323417,
-          "download_count": 15
+          "name": "CapeEditor-v1.2.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0-hotreload.zip",
+          "size": 323523,
+          "download_count": 1
+        },
+        {
+          "name": "CapeEditor-v1.2.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0.zip",
+          "size": 323523,
+          "download_count": 1
         }
       ]
     },
     "fabuleo8796/FlippyAuras": {
-      "tag_name": "v0.2.2",
-      "name": "Flippy Auras 0.2.2",
-      "body": "## Flippy Auras 0.2.2\n\n- **FIH Sync comes included:** sharing with other modded players works out of the box, nothing else to install. With several of my mods installed, the game runs only one copy of it.\n- Nothing else changed.\n\n**Install:** update from FIH Mod Manager, or extract `FlippyAuras-v0.2.2.zip` into the game folder.\n",
-      "published_at": "2026-11-13T20:18:36Z",
-      "html_url": "https://github.com/fabuleo8796/FlippyAuras/releases/tag/v0.2.2",
+      "tag_name": "v0.3.0",
+      "name": "Flippy Auras 0.3.0",
+      "body": "## Flippy Auras 0.3.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `FlippyAuras-v0.3.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n\r\n**Install:** update from FIH Mod Manager (pick `FlippyAuras-v0.3.0-hotreload.zip` to switch it on and off without restarting), or extract `FlippyAuras-v0.3.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:13Z",
+      "html_url": "https://github.com/fabuleo8796/FlippyAuras/releases/tag/v0.3.0",
       "assets": [
         {
-          "name": "FlippyAuras-v0.2.2.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.2.2/FlippyAuras-v0.2.2.zip",
-          "size": 326221,
-          "download_count": 27
+          "name": "FlippyAuras-v0.3.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0-hotreload.zip",
+          "size": 326405,
+          "download_count": 2
+        },
+        {
+          "name": "FlippyAuras-v0.3.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0.zip",
+          "size": 326405,
+          "download_count": 1
         }
       ]
     },
     "fabuleo8796/BodyAccessories": {
-      "tag_name": "v0.3.0",
-      "name": "Body Accessories(+) 0.3.0",
-      "body": "## Body Accessories(+) 0.3.0\n\n- **The rigged Flippy is included** (this was the separate FIH Blender Pack). At the main menu the mod copies every body skin, face, hat and back item out of your own game, once. Then press **X** in a level and **Open in Blender** under **Rigged Flippy**: Blender opens with a fully rigged Flippy (bendy spine, squash & stretch, skin/face/expression/hat/back pickers, cloth physics for capes, toon outline). He's saved, so he's there as you left him next time.\n- Want him in any Blender file? Install `fih_flippy_pack.py` (in the mod's folder) as a Blender add-on.\n- **Had FIH Blender Pack?** Delete `BepInEx\\plugins\\FIHBlenderPack`. Your copied skins and the add-on keep working (same folder).\n- The panel shows 5 accessories at once now (more are still worn), to make room.\n\n**Install:** update from FIH Mod Manager, or extract `BodyAccessories-v0.3.0.zip` into the game folder.\n",
-      "published_at": "2026-12-14T00:13:51Z",
-      "html_url": "https://github.com/fabuleo8796/BodyAccessories/releases/tag/v0.3.0",
+      "tag_name": "v0.3.1",
+      "name": "Body Accessories(+) 0.3.1",
+      "body": "## Body Accessories(+) 0.3.1\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `BodyAccessories-v0.3.1-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n\r\n**Install:** update from FIH Mod Manager (pick `BodyAccessories-v0.3.1-hotreload.zip` to switch it on and off without restarting), or extract `BodyAccessories-v0.3.1.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:22Z",
+      "html_url": "https://github.com/fabuleo8796/BodyAccessories/releases/tag/v0.3.1",
       "assets": [
         {
-          "name": "BodyAccessories-v0.3.0.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.0/BodyAccessories-v0.3.0.zip",
-          "size": 528032,
+          "name": "BodyAccessories-v0.3.1-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.1/BodyAccessories-v0.3.1-hotreload.zip",
+          "size": 523574,
+          "download_count": 1
+        },
+        {
+          "name": "BodyAccessories-v0.3.1.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.1/BodyAccessories-v0.3.1.zip",
+          "size": 523574,
           "download_count": 1
         }
       ]
     },
     "fabuleo8796/FIHUltra": {
-      "tag_name": "v0.3.0",
-      "name": "FIH Ultra v0.3.0",
-      "body": "First release of FIH Ultra, a graphics mod that gives Flipping is Hard a cinematic look while keeping its toy style.\n\n- Sharper image (full resolution), better and longer shadows, smooth edges (TAA) with a light sharpen\n- Cinematic colour, ambient occlusion, bloom and god rays that match each level's sky\n- Photo preset with golden hour and depth of field, for screenshots and videos\n- U opens the panel (presets, every effect with its own switch and strength, FPS), F7 shows before and after\n\nInstall: extract `FIHUltra-v0.3.0.zip` into the game folder (the one with `Flipping is Hard.exe`). You need BepInEx 6 IL2CPP. Client-side only, safe in multiplayer.\n",
-      "published_at": "2026-11-05T20:22:52Z",
-      "html_url": "https://github.com/fabuleo8796/FIHUltra/releases/tag/v0.3.0",
+      "tag_name": "v0.4.0",
+      "name": "FIH Ultra v0.4.0",
+      "body": "## FIH Ultra v0.4.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `FIHUltra-v0.4.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n- Switching off brings back the game's own graphics.\r\n\r\n**Install:** update from FIH Mod Manager (pick `FIHUltra-v0.4.0-hotreload.zip` to switch it on and off without restarting), or extract `FIHUltra-v0.4.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:17Z",
+      "html_url": "https://github.com/fabuleo8796/FIHUltra/releases/tag/v0.4.0",
       "assets": [
         {
-          "name": "FIHUltra-v0.3.0.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.3.0/FIHUltra-v0.3.0.zip",
-          "size": 163328,
-          "download_count": 38
+          "name": "FIHUltra-v0.4.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0-hotreload.zip",
+          "size": 163861,
+          "download_count": 2
+        },
+        {
+          "name": "FIHUltra-v0.4.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0.zip",
+          "size": 163861,
+          "download_count": 1
         }
       ]
     },
@@ -101,7 +131,7 @@
           "name": "FirstPersonFIH.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FirstPersonIsHard/releases/download/v1.0.0/FirstPersonFIH.dll",
           "size": 41984,
-          "download_count": 18
+          "download_count": 19
         }
       ]
     },
@@ -121,17 +151,23 @@
       ]
     },
     "fabuleo8796/TripodCam": {
-      "tag_name": "v0.5.1",
-      "name": "Tripod Cam 0.5.1",
-      "body": "## Tripod Cam 0.5.1\n\n- **FIH Sync comes included:** sharing with other modded players works out of the box, nothing else to install. With several of my mods installed, the game runs only one copy of it.\n- Nothing else changed.\n\n**Install:** update from FIH Mod Manager, or extract `TripodCam-v0.5.1.zip` into the game folder.\n",
-      "published_at": "2026-11-13T20:19:03Z",
-      "html_url": "https://github.com/fabuleo8796/TripodCam/releases/tag/v0.5.1",
+      "tag_name": "v0.6.0",
+      "name": "Tripod Cam 0.6.0",
+      "body": "## Tripod Cam 0.6.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `TripodCam-v0.6.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n- **For FlippyOS:** its Camera app can show the tripod's live view and take photos.\r\n\r\n**Install:** update from FIH Mod Manager (pick `TripodCam-v0.6.0-hotreload.zip` to switch it on and off without restarting), or extract `TripodCam-v0.6.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:26Z",
+      "html_url": "https://github.com/fabuleo8796/TripodCam/releases/tag/v0.6.0",
       "assets": [
         {
-          "name": "TripodCam-v0.5.1.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.5.1/TripodCam-v0.5.1.zip",
-          "size": 349892,
-          "download_count": 11
+          "name": "TripodCam-v0.6.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.6.0/TripodCam-v0.6.0-hotreload.zip",
+          "size": 352872,
+          "download_count": 1
+        },
+        {
+          "name": "TripodCam-v0.6.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.6.0/TripodCam-v0.6.0.zip",
+          "size": 352872,
+          "download_count": 1
         }
       ]
     },
@@ -161,7 +197,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
           "size": 119296,
-          "download_count": 40
+          "download_count": 41
         }
       ]
     },
@@ -287,7 +323,7 @@
           "name": "TextChat.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.4.0/TextChat.dll",
           "size": 353280,
-          "download_count": 28
+          "download_count": 29
         }
       ]
     },
@@ -343,23 +379,23 @@
       ]
     },
     "fabuleo8796/WorldNamer": {
-      "tag_name": "v1.0.0",
-      "name": "Fabuleo's World Namer v1.0.0",
-      "body": "Give your worlds real names ✏️\n\n**Install:** you need BepInEx 6 bleeding edge (IL2CPP) in your Flipping is Hard folder. Then unzip `FabuleosWorldNamer-v1.0.0.zip` into the game folder (`FabuleosWorldNamer.dll` goes to `BepInEx/plugins/`), or drop the loose DLL there.\n\n**Use:** in the world list, click the ✏️ pencil next to a world (or select it and press **R**), type a name, **Enter** to save, **Esc** to cancel.\n\nNames are kept by the mod in `BepInEx/config/FabuleosWorldNamer.json`; the game's own saves are never changed.",
-      "published_at": "2026-11-06T20:37:39Z",
-      "html_url": "https://github.com/fabuleo8796/WorldNamer/releases/tag/v1.0.0",
+      "tag_name": "v1.1.0",
+      "name": "Fabuleo's World Namer v1.1.0",
+      "body": "## Fabuleo's World Namer v1.1.0\r\n\r\n- **Switch it on and off without restarting:** in FIH Mods Menu (main menu → **Mods** → **Installed**). Install the `FabuleosWorldNamer-v1.1.0-hotreload.zip` file for this. Switching off removes everything the mod added and puts the game back the way it was.\r\n- Switching off puts the worlds' normal names back in the list.\r\n\r\n**Install:** update from FIH Mod Manager (pick `FabuleosWorldNamer-v1.1.0-hotreload.zip` to switch it on and off without restarting), or extract `FabuleosWorldNamer-v1.1.0.zip` into the game folder.\r\n\r\nFIH Sync comes included, as before.\r\n",
+      "published_at": "2026-12-14T14:07:36Z",
+      "html_url": "https://github.com/fabuleo8796/WorldNamer/releases/tag/v1.1.0",
       "assets": [
         {
-          "name": "FabuleosWorldNamer-v1.0.0.zip",
-          "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.0.0/FabuleosWorldNamer-v1.0.0.zip",
-          "size": 17249,
-          "download_count": 9
+          "name": "FabuleosWorldNamer-v1.1.0-hotreload.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0-hotreload.zip",
+          "size": 23608,
+          "download_count": 1
         },
         {
-          "name": "FabuleosWorldNamer.dll",
-          "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.0.0/FabuleosWorldNamer.dll",
-          "size": 284672,
-          "download_count": 0
+          "name": "FabuleosWorldNamer-v1.1.0.zip",
+          "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0.zip",
+          "size": 23608,
+          "download_count": 1
         }
       ]
     },
