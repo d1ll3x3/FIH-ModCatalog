@@ -197,7 +197,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
           "size": 119296,
-          "download_count": 49
+          "download_count": 50
         }
       ]
     },
@@ -223,17 +223,17 @@
       ]
     },
     "PgoTracker/SOB-mod": {
-      "tag_name": "1.0.0",
-      "name": "SOB 1.0.1",
-      "body": "",
-      "published_at": "2026-11-27T14:04:21Z",
-      "html_url": "https://github.com/PgoTracker/SOB-mod/releases/tag/1.0.0",
+      "tag_name": "1.2.1",
+      "name": "Sum of Best 1.2.1",
+      "body": "Adds ScriptEngine unload support. Disabling removes the Harmony patches and SOB columns, restores split widths and highlighted text colours, and clears in-memory tracking. Saved segment data stays in BepInEx/config/fih.sumofbest.\n\nFor live toggling, use BepInEx/scripts with ScriptEngine. Updates preserve installation mode. If your old copy is in plugins, back up your segment data, uninstall the old copy, restart and reinstall through Discovery. Keep only one copy.\n\nBuild, IL verification and Mods Menu restart detection passed. In-game reload testing is pending.\n\nSHA-256 3C99447AE6FD1C14CF169DE25A228D1DC16A28F8ADA1BB20E4ACF8BC9767AF10",
+      "published_at": "2026-12-18T18:26:41Z",
+      "html_url": "https://github.com/PgoTracker/SOB-mod/releases/tag/1.2.1",
       "assets": [
         {
           "name": "SumOfBestMod.dll",
-          "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.0.0/SumOfBestMod.dll",
-          "size": 13312,
-          "download_count": 16
+          "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.2.1/SumOfBestMod.dll",
+          "size": 15872,
+          "download_count": 3
         }
       ]
     },
