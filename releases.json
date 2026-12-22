@@ -68,13 +68,13 @@
           "name": "FlippyAuras-v0.3.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0-hotreload.zip",
           "size": 326405,
-          "download_count": 5
+          "download_count": 6
         },
         {
           "name": "FlippyAuras-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0.zip",
           "size": 326405,
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
@@ -197,7 +197,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
           "size": 119296,
-          "download_count": 55
+          "download_count": 56
         }
       ]
     },
@@ -233,7 +233,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.2.1/SumOfBestMod.dll",
           "size": 15872,
-          "download_count": 10
+          "download_count": 13
         }
       ]
     },
@@ -248,7 +248,7 @@
           "name": "OfficialSpeedrunMod.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_OfficialSpeedrunMod/releases/download/v1.2.0/OfficialSpeedrunMod.dll",
           "size": 81408,
-          "download_count": 44
+          "download_count": 45
         }
       ]
     },
@@ -323,7 +323,7 @@
           "name": "TextChat.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.5.0/TextChat.dll",
           "size": 416256,
-          "download_count": 4
+          "download_count": 8
         }
       ]
     },
@@ -389,13 +389,13 @@
           "name": "FabuleosWorldNamer-v1.1.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0-hotreload.zip",
           "size": 23608,
-          "download_count": 4
+          "download_count": 5
         },
         {
           "name": "FabuleosWorldNamer-v1.1.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0.zip",
           "size": 23608,
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
