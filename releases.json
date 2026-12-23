@@ -197,7 +197,7 @@
           "name": "FlippingIsHardTrainer.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsHard-Trainer-BepInEx/releases/download/v1.11.0/FlippingIsHardTrainer.dll",
           "size": 119296,
-          "download_count": 58
+          "download_count": 59
         }
       ]
     },
@@ -233,7 +233,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.2.1/SumOfBestMod.dll",
           "size": 15872,
-          "download_count": 14
+          "download_count": 15
         }
       ]
     },
@@ -248,7 +248,7 @@
           "name": "OfficialSpeedrunMod.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_OfficialSpeedrunMod/releases/download/v1.2.0/OfficialSpeedrunMod.dll",
           "size": 81408,
-          "download_count": 46
+          "download_count": 47
         }
       ]
     },
@@ -313,17 +313,17 @@
       ]
     },
     "GamingGamer115/FIH-Text-Chat": {
-      "tag_name": "v1.5.0",
-      "name": "v1.5.0 - Text-to-speech and some polishing",
-      "body": "## New\r\n- **Text-to-speech** - `/tts <text>` speaks through your voice chat; everyone who can hear you hears it, with or without the mod. Windows voices only, nothing to install. `/ttsstop` stops it, and `/ttsconfig` to manage it.\r\n- **Multi-line input** (on by default) the input box grows as you type, Shift+Enter for newlines, and its own scrollbar. Old single-line box: `MultiLineInput` off.\r\n- **Character counter** in the chat box (`123/450`). Hide with `ShowCharCounter`.\r\n\r\n## Changed\r\n- Long messages (up to 450 chars) are now sent as **one message** instead of being split into up to three parts.\r\n- Wheel scrolling is smooth instead of jumping.\r\n- History recall is smarter: Up from the start of your text, and Down restores what you were typing.\r\n- Shift+Up/Down now selects text natively.\r\n\r\n## Fixed\r\n- Emote cache now re-downloads itself if it gets corrupted or oversized.\r\n- A broken Twitch stream could grow memory without bound - now capped.\r\n- Stream linking no longer leaks HTTP clients; \"hidden messages\" notices show the right platform.\r\n- Minor: IME cursor follows the grown chat box, suggestion no longer double-applies on Enter.\r\n",
-      "published_at": "2026-12-20T23:06:16Z",
-      "html_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/tag/v1.5.0",
+      "tag_name": "v1.5.1",
+      "name": "v1.5.1 - TTS Polish and Bug Fixes",
+      "body": "## Changes\r\n- TTS volume range is now 0–100 (matches the actual SAPI scale; 100–125 had no effect).\r\n- TTS HearYourself is now `true` by default (you hear your own TTS speech on your speakers).\r\n- TTS Voice: an empty value now means \"no voice selected\" and `/tts` refuses to speak until you pick one. Type `default` to clear the voice.\r\n\r\n## Fixes\r\n- TTS: no more dips between sentence parts (fade now only at utterance start/end, not per-part boundary).\r\n- TTS: the \"nobody heard that\" watchdog now shows diagnostic counters and the last recorded failure reason in chat.\r\n- TTS: all diagnostic frame counters are now thread-safe.\r\n- Stream-linker: `CancellationTokenSource` disposed on stop (leak fix).\r\n- YouTube: HTTP responses disposed after reading (leak fix).\r\n- Selection: last character of a split chat line is now selectable.\r\n- Chat scroll: new messages during typing now track the scroll target correctly.\r\n- `/reset` with empty default: shows \"(empty).\"\r\n- `/set` with empty value: shows \"was cleared\".\r\n- Profanity filter: removed fuzzy one-edit-away matching to reduce false positives.",
+      "published_at": "2026-12-23T00:55:31Z",
+      "html_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/tag/v1.5.1",
       "assets": [
         {
           "name": "TextChat.dll",
-          "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.5.0/TextChat.dll",
-          "size": 416256,
-          "download_count": 10
+          "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.5.1/TextChat.dll",
+          "size": 424960,
+          "download_count": 2
         }
       ]
     },
