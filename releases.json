@@ -26,13 +26,13 @@
           "name": "StickerSwap-v1.2.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.2.0/StickerSwap-v1.2.0-hotreload.zip",
           "size": 391965,
-          "download_count": 7
+          "download_count": 8
         },
         {
           "name": "StickerSwap-v1.2.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/StickerSwap/releases/download/v1.2.0/StickerSwap-v1.2.0.zip",
           "size": 391965,
-          "download_count": 6
+          "download_count": 7
         }
       ]
     },
@@ -47,13 +47,13 @@
           "name": "CapeEditor-v1.2.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0-hotreload.zip",
           "size": 323523,
-          "download_count": 6
+          "download_count": 7
         },
         {
           "name": "CapeEditor-v1.2.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/CapeEditor/releases/download/v1.2.0/CapeEditor-v1.2.0.zip",
           "size": 323523,
-          "download_count": 8
+          "download_count": 9
         }
       ]
     },
@@ -68,13 +68,13 @@
           "name": "FlippyAuras-v0.3.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0-hotreload.zip",
           "size": 326405,
-          "download_count": 7
+          "download_count": 8
         },
         {
           "name": "FlippyAuras-v0.3.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FlippyAuras/releases/download/v0.3.0/FlippyAuras-v0.3.0.zip",
           "size": 326405,
-          "download_count": 7
+          "download_count": 8
         }
       ]
     },
@@ -89,13 +89,13 @@
           "name": "BodyAccessories-v0.3.1-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.1/BodyAccessories-v0.3.1-hotreload.zip",
           "size": 523574,
-          "download_count": 7
+          "download_count": 8
         },
         {
           "name": "BodyAccessories-v0.3.1.zip",
           "browser_download_url": "https://github.com/fabuleo8796/BodyAccessories/releases/download/v0.3.1/BodyAccessories-v0.3.1.zip",
           "size": 523574,
-          "download_count": 5
+          "download_count": 6
         }
       ]
     },
@@ -110,13 +110,13 @@
           "name": "FIHUltra-v0.4.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0-hotreload.zip",
           "size": 163861,
-          "download_count": 9
+          "download_count": 10
         },
         {
           "name": "FIHUltra-v0.4.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/FIHUltra/releases/download/v0.4.0/FIHUltra-v0.4.0.zip",
           "size": 163861,
-          "download_count": 12
+          "download_count": 13
         }
       ]
     },
@@ -131,22 +131,22 @@
           "name": "FirstPersonFIH.dll",
           "browser_download_url": "https://github.com/d1ll3x3/FirstPersonIsHard/releases/download/v1.0.0/FirstPersonFIH.dll",
           "size": 41984,
-          "download_count": 22
+          "download_count": 23
         }
       ]
     },
     "GamingGamer115/FIH-Photo-Mode": {
-      "tag_name": "v1.0",
-      "name": "v1.0",
-      "body": "### The Release",
-      "published_at": "2026-12-22T04:09:03Z",
-      "html_url": "https://github.com/GamingGamer115/FIH-Photo-Mode/releases/tag/v1.0",
+      "tag_name": "v1.1.0",
+      "name": "v1.1.0 - Mod Menu support",
+      "body": "## Added\r\n- Mod Menu support: the plugin can now be unloaded and reloaded in game through the FIH Mod Menu (ScriptEngine), without restarting the game.",
+      "published_at": "2026-12-24T23:11:24Z",
+      "html_url": "https://github.com/GamingGamer115/FIH-Photo-Mode/releases/tag/v1.1.0",
       "assets": [
         {
           "name": "PhotoMode.dll",
-          "browser_download_url": "https://github.com/GamingGamer115/FIH-Photo-Mode/releases/download/v1.0/PhotoMode.dll",
-          "size": 44032,
-          "download_count": 5
+          "browser_download_url": "https://github.com/GamingGamer115/FIH-Photo-Mode/releases/download/v1.1.0/PhotoMode.dll",
+          "size": 45056,
+          "download_count": 3
         }
       ]
     },
@@ -161,13 +161,13 @@
           "name": "TripodCam-v0.6.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.6.0/TripodCam-v0.6.0-hotreload.zip",
           "size": 352872,
-          "download_count": 5
+          "download_count": 6
         },
         {
           "name": "TripodCam-v0.6.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/TripodCam/releases/download/v0.6.0/TripodCam-v0.6.0.zip",
           "size": 352872,
-          "download_count": 5
+          "download_count": 6
         }
       ]
     },
@@ -233,7 +233,7 @@
           "name": "SumOfBestMod.dll",
           "browser_download_url": "https://github.com/PgoTracker/SOB-mod/releases/download/1.2.1/SumOfBestMod.dll",
           "size": 15872,
-          "download_count": 19
+          "download_count": 20
         }
       ]
     },
@@ -263,7 +263,7 @@
           "name": "ChaosIsHard-v1.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/ChaosIsHard/releases/download/v1.1.0/ChaosIsHard-v1.1.0.zip",
           "size": 70250,
-          "download_count": 72
+          "download_count": 73
         }
       ]
     },
@@ -278,7 +278,7 @@
           "name": "ChainedIsHard-v1.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/ChainedIsHard/releases/download/v1.1.0/ChainedIsHard-v1.1.0.zip",
           "size": 51431,
-          "download_count": 22
+          "download_count": 23
         }
       ]
     },
@@ -308,7 +308,7 @@
           "name": "GrapplingHook-v0.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/FIH_GrapplingHook/releases/download/v0.1.0/GrapplingHook-v0.1.0.zip",
           "size": 19255,
-          "download_count": 35
+          "download_count": 36
         }
       ]
     },
@@ -323,21 +323,21 @@
           "name": "TextChat.dll",
           "browser_download_url": "https://github.com/GamingGamer115/FIH-Text-Chat/releases/download/v1.5.1/TextChat.dll",
           "size": 424960,
-          "download_count": 5
+          "download_count": 7
         }
       ]
     },
     "GamingGamer115/FIH-Korean-Translator": {
-      "tag_name": "v1.2.1",
-      "name": "v1.2.1 - Performance | 성능",
-      "body": "## Performance Improvements\r\n- Text detection: Text boxes are checked once and remembered to avoid repeating work.\r\n- Scanning: Scanning is limited each frame to reduce lag. Regular scans run every 1.5 seconds, with extra scans when menus open.\r\n- Korean letters: The 941 Korean letters are loaded gradually after startup to avoid performance spikes.\r\n- File saving: Untranslated text logs are saved in the background.\r\n- Quick scans: New menus are scanned shortly after opening so text gets translated faster.\r\n- Performance log: A performance report is added to the BepInEx log every minute.\r\n## Trade-offs\r\n- Text boxes won't be re-checked if moved to a different parent until the next scene change.\r\n- Some menu text may take up to 1.5 seconds to translate.\r\n- Korean letter preparation uses an extra 10–15 MB of video memory. You can disable it with PrepareKoreanLetters = false.\r\n\r\n## 성능 개선\r\n- **텍스트 감지:** 텍스트 상자를 한 번만 확인하고 결과를 저장하여 불필요한 반복 작업을 방지합니다.\r\n- **스캔:** 렉을 줄이기 위해 프레임마다 스캔 작업량을 제한합니다. 일반 스캔은 1.5초마다 실행되며, 메뉴가 열리면 추가 스캔을 진행합니다.\r\n- **한글 글자:** 총 941개의 한글 글자를 게임 시작 후 조금씩 불러와 성능 저하를 방지합니다.\r\n- **파일 저장:** 번역되지 않은 텍스트 로그를 백그라운드에서 저장합니다.\r\n- **빠른 스캔:** 새 메뉴가 열리면 잠시 후 추가 스캔을 실행하여 텍스트가 더 빠르게 번역되도록 합니다.\r\n- **성능 로그:** 매분 BepInEx 로그에 성능 보고서를 기록합니다.\r\n## 단점 및 변경 사항\r\n- 텍스트 상자가 다른 부모 오브젝트로 이동하면 다음 씬 전환 전까지 다시 확인하지 않습니다.\r\n- 일부 메뉴 텍스트는 번역되는 데 최대 1.5초가 걸릴 수 있습니다.\r\n- 한글 글자 사전 준비 기능은 추가로 10~15MB의 비디오 메모리를 사용합니다. 필요하지 않다면 `PrepareKoreanLetters = false`로 설정하여 비활성화할 수 있습니다.",
-      "published_at": "2026-12-21T04:23:49Z",
-      "html_url": "https://github.com/GamingGamer115/FIH-Korean-Translator/releases/tag/v1.2.1",
+      "tag_name": "v1.2.2",
+      "name": "v1.2.2 - Mod Menu | 모드",
+      "body": "## Added\r\n- Mod Menu support: the plugin can now be unloaded and reloaded in game through the FIH Mod Menu (ScriptEngine), without restarting the game.",
+      "published_at": "2026-12-24T22:32:28Z",
+      "html_url": "https://github.com/GamingGamer115/FIH-Korean-Translator/releases/tag/v1.2.2",
       "assets": [
         {
           "name": "KoreanTranslator.dll",
-          "browser_download_url": "https://github.com/GamingGamer115/FIH-Korean-Translator/releases/download/v1.2.1/KoreanTranslator.dll",
-          "size": 389120,
+          "browser_download_url": "https://github.com/GamingGamer115/FIH-Korean-Translator/releases/download/v1.2.2/KoreanTranslator.dll",
+          "size": 390144,
           "download_count": 2
         }
       ]
@@ -353,7 +353,7 @@
           "name": "FlippingIsTag-v1.1.0.zip",
           "browser_download_url": "https://github.com/d1ll3x3/FlippingIsTag/releases/download/v1.1.0/FlippingIsTag-v1.1.0.zip",
           "size": 147993,
-          "download_count": 17
+          "download_count": 18
         }
       ]
     },
@@ -389,13 +389,13 @@
           "name": "FabuleosWorldNamer-v1.1.0-hotreload.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0-hotreload.zip",
           "size": 23608,
-          "download_count": 6
+          "download_count": 7
         },
         {
           "name": "FabuleosWorldNamer-v1.1.0.zip",
           "browser_download_url": "https://github.com/fabuleo8796/WorldNamer/releases/download/v1.1.0/FabuleosWorldNamer-v1.1.0.zip",
           "size": 23608,
-          "download_count": 6
+          "download_count": 7
         }
       ]
     },
@@ -410,7 +410,7 @@
           "name": "FlippingSpeedrunTools.dll",
           "browser_download_url": "https://github.com/PlixtzlBit/FlippingSpeedrunTools/releases/download/1.0.2/FlippingSpeedrunTools.dll",
           "size": 15872,
-          "download_count": 28
+          "download_count": 30
         }
       ]
     },
